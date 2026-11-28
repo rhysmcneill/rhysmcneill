@@ -18,7 +18,7 @@ I design and build cloud-native platforms on AWS using containerised orchestrato
 ## Currently Building
 
 - 🤖 Actively building an agentic AI skills library called [agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library) for standardizing and orchestrating AI agent behavior across companies, projects, teams and repositories.
-- 🛡️ Contributing to and building opensource software to help the world be a better place. Check out my most recent opensource tools [ssmctl](https://github.com/rhysmcneill/ssmctl) and [helm-semver](https://github.com/rhysmcneill/helm-semver). 
+- 🛡️ Contributing to and building opensource software to help the world be a better place. Check out my most recent opensource tools [ssmctl](https://github.com/rhysmcneill/ssmctl), [helm-semver](https://github.com/rhysmcneill/helm-semver) & [deployground](https://github.com/rhysmcneill/deployground). 
 - ⌨️ Building my own personal projects to help hone my skills, and develop new leading products in the Platform Engineering world.
 - 🚀 GitOps pipelines with ArgoCD, Kargo and help OSS projects set up release pipelines via GitHub Actions
 
