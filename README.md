@@ -59,16 +59,16 @@ I design and build cloud-native platforms on AWS using containerised orchestrato
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#11](https://github.com/rhysmcneill/agentic-ai-library/pull/11) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
-2. 💪 Opened PR [#11](https://github.com/rhysmcneill/agentic-ai-library/pull/11) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
-3. 🎉 Merged PR [#10](https://github.com/rhysmcneill/agentic-ai-library/pull/10) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
-4. 💪 Opened PR [#10](https://github.com/rhysmcneill/agentic-ai-library/pull/10) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
-5. 🎉 Merged PR [#63](https://github.com/rhysmcneill/deployground/pull/63) in [rhysmcneill/deployground](https://github.com/rhysmcneill/deployground)
-6. 💪 Opened PR [#63](https://github.com/rhysmcneill/deployground/pull/63) in [rhysmcneill/deployground](https://github.com/rhysmcneill/deployground)
-7. 🎉 Merged PR [#9](https://github.com/rhysmcneill/agentic-ai-library/pull/9) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
-8. 💪 Opened PR [#9](https://github.com/rhysmcneill/agentic-ai-library/pull/9) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
-9. 🎉 Merged PR [#52](https://github.com/rhysmcneill/agentic-idp/pull/52) in [rhysmcneill/agentic-idp](https://github.com/rhysmcneill/agentic-idp)
-10. 🎉 Merged PR [#60](https://github.com/rhysmcneill/deployground/pull/60) in [rhysmcneill/deployground](https://github.com/rhysmcneill/deployground)
+1. 🗣 Commented on [#191](https://github.com/kagent-dev/substrate/issues/191#issuecomment-7624624652) in [kagent-dev/substrate](https://github.com/kagent-dev/substrate)
+2. ❗ Opened issue [#221](https://github.com/kagent-dev/substrate/issues/221) in [kagent-dev/substrate](https://github.com/kagent-dev/substrate)
+3. 🎉 Merged PR [#11](https://github.com/rhysmcneill/agentic-ai-library/pull/11) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
+4. 💪 Opened PR [#11](https://github.com/rhysmcneill/agentic-ai-library/pull/11) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
+5. 🎉 Merged PR [#10](https://github.com/rhysmcneill/agentic-ai-library/pull/10) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
+6. 💪 Opened PR [#10](https://github.com/rhysmcneill/agentic-ai-library/pull/10) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
+7. 🎉 Merged PR [#63](https://github.com/rhysmcneill/deployground/pull/63) in [rhysmcneill/deployground](https://github.com/rhysmcneill/deployground)
+8. 💪 Opened PR [#63](https://github.com/rhysmcneill/deployground/pull/63) in [rhysmcneill/deployground](https://github.com/rhysmcneill/deployground)
+9. 🎉 Merged PR [#9](https://github.com/rhysmcneill/agentic-ai-library/pull/9) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
+10. 💪 Opened PR [#9](https://github.com/rhysmcneill/agentic-ai-library/pull/9) in [rhysmcneill/agentic-ai-library](https://github.com/rhysmcneill/agentic-ai-library)
 <!--END_SECTION:activity-->
 
 ![Activity Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rhysmcneill&theme=radical)
